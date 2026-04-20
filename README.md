@@ -20,4 +20,4 @@ Generate secure random passwords.
 - Save passwords
 
 ## 👨‍💻 Author
-Your Name
+Dominick Gili
