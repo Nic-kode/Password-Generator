@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+
+  <body>
+    <div id="toast" class="toast">Mensaje de alerta</div>
+    <div class="container">
+      <h1>Password Generator</h1>
+
+      <div class="pass-container">
+        <p id="password-text"></p>
+        <i class="fa-regular fa-copy" id="copy-btn"></i>
+      </div>
+
+      <!-- Config -->
+      <div class="config-container">
+        <!-- Password Length -->
+        <div class="config" id="password-length">
+          <h3>Password Length</h3>
+          <input
+            id="password-input"
+            type="range"
+            min="1"
+            max="26"
+            value="26   "
+            step="1" />
+          <p class="input-number" id="range-value">26</p>
+        </div>
+
+        <!-- Include Uppercase -->
+        <div class="config" id="uppercase">
+          <h3>Include Uppercase</h3>
+          <input id="uppercase-input" type="checkbox" />
+        </div>
+
+        <!-- Include Lowercase -->
+        <div class="config" id="lowercase">
+          <h3>Include Lowercase</h3>
+          <input id="lowercase-input" type="checkbox" />
+        </div>
+
+        <!-- Include Symbols -->
+        <div class="config" id="symbols">
+          <h3>Include Symbols</h3>
+          <input id="symbols-input" type="checkbox" />
+        </div>
+      </div>
+      <!-- cierre config-container -->
+      <button id="generate-btn">
+        <i class="fa-solid fa-key"></i> Generate Password
+      </button>
+
+      <!-- Password Strength -->
+      <div class="password-strength">
+        <div class="strength-info">
+          <h3>Password Strength:</h3>
+          <h3 id="strength-text">None</h3>
+        </div>
+        <div class="strong-bar">
+          <div class="strong-bar-fill" id="strong-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+    <!-- cierre container -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
